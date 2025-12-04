@@ -14,7 +14,12 @@
   :managed-dependencies
   [[commons-codec "1.18.0"]
    ;; [com.google.errorprone/error_prone_annotations "2.4.0"]
-   [com.google.code.findbugs/jsr305 "3.0.2"]]
+   [com.google.code.findbugs/jsr305 "3.0.2"]
+   ;; Fix CVE-2025-52999 in jackson-core
+   [com.fasterxml.jackson.core/jackson-core "2.15.0"]
+   [com.fasterxml.jackson.core/jackson-databind "2.15.0"]
+   [com.fasterxml.jackson.core/jackson-annotations "2.15.0"]
+   [com.fasterxml.jackson.dataformat/jackson-dataformat-cbor "2.15.0"]]
 
   :dependencies
   [[org.clojure/clojure "1.12.0"]

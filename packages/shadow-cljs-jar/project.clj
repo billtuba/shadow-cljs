@@ -4,6 +4,12 @@
   ["-target" "1.8"
    "-source" "1.8"]
 
+  :managed-dependencies
+  [[com.fasterxml.jackson.core/jackson-core "2.15.0"]
+   [com.fasterxml.jackson.core/jackson-databind "2.15.0"]
+   [com.fasterxml.jackson.core/jackson-annotations "2.15.0"]
+   [com.fasterxml.jackson.dataformat/jackson-dataformat-cbor "2.15.0"]]
+
   :dependencies
   [[org.clojure/clojure "1.10.1"]
    [com.cemerick/pomegranate "1.1.0"]
